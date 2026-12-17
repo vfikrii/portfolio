@@ -1015,6 +1015,13 @@ ul {
     margin-top: auto;
 }
 
+.cert-date {
+    font-family: var(--font-mono);
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    margin-top: 6px;
+}
+
 /* =========================================
    CONTACT SECTION
 ========================================= */
@@ -1052,6 +1059,10 @@ ul {
     display: flex;
     align-items: center;
     gap: 15px;
+}
+
+.method a:hover {
+    color: var(--accent-color);
 }
 
 .method i {
